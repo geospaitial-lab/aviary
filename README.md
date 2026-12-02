@@ -65,7 +65,7 @@ with minimal boilerplate – from quick prototyping to production-grade pipeline
 pip install geospaitial-lab-aviary
 ```
 
-Note that aviary requires Python 3.10 or later.
+Note that aviary requires Python 3.11 or later.
 
 Have a look at the [installation guide][installation guide pip] for further information.
 
@@ -77,7 +77,7 @@ Have a look at the [installation guide][installation guide pip] for further info
 uv pip install geospaitial-lab-aviary
 ```
 
-Note that aviary requires Python 3.10 or later.
+Note that aviary requires Python 3.11 or later.
 
 Have a look at the [installation guide][installation guide uv] for further information.
 
